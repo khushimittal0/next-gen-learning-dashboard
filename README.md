@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Aether Learn - Student Dashboard
 
 A futuristic, dark-mode Student Dashboard prototype. This application is built as a submission for the Frontend Intern Challenge, showcasing Next.js server-side rendering, Supabase integration, Tailwind CSS v4 styling, and spring-physics animations via Framer Motion.
@@ -76,3 +77,6 @@ npm install
 npm run dev
 ```
 Open [http://localhost:3000](http://localhost:3000) to view it.
+=======
+# next-gen-learning-dashboard
+>>>>>>> b39e93ed305c48ac426e49731579126ba673bdaa
