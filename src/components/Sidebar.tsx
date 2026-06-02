@@ -21,8 +21,12 @@ const navItems = [
   { id: 'settings', label: 'Settings', icon: Settings },
 ];
 
-export default function Sidebar() {
-  const [activeTab, setActiveTab] = useState('dashboard');
+interface SidebarProps {
+  activeTab: string;
+  setActiveTab: (tabId: string) => void;
+}
+
+export default function Sidebar({ activeTab, setActiveTab }: SidebarProps) {
   const [isCollapsed, setIsCollapsed] = useState(false);
 
   return (
@@ -66,7 +70,7 @@ export default function Sidebar() {
         }`}
       >
         {/* Brand / Logo Section */}
-        <div className="flex items-center justify-between h-20 px-6 border-b border-neutral-900">
+        <div className="flex items-center justify-between h-20 px-6 border-b border-neutral-900 flex-shrink-0">
           <div className="flex items-center gap-3 overflow-hidden">
             <div className="flex items-center justify-center p-2 rounded-xl bg-gradient-to-tr from-accent-purple to-accent-blue shadow-lg shadow-accent-purple/20 flex-shrink-0">
               <GraduationCap className="h-6 w-6 text-white" />
@@ -144,7 +148,7 @@ export default function Sidebar() {
         </div>
 
         {/* Sidebar Footer User Details */}
-        <div className="p-4 border-t border-neutral-900">
+        <div className="p-4 border-t border-neutral-900 flex-shrink-0">
           <div className="flex items-center gap-3 p-2 rounded-xl hover:bg-neutral-900/40 transition-colors cursor-pointer group relative">
             <div className="h-9 w-9 rounded-full bg-gradient-to-br from-accent-purple/30 to-accent-blue/30 border border-accent-purple/20 flex items-center justify-center text-sm font-bold text-accent-purple flex-shrink-0">
               JD

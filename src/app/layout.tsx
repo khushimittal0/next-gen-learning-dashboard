@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Outfit, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
-import Sidebar from "@/components/Sidebar";
 
 const outfit = Outfit({
   subsets: ["latin"],
@@ -25,14 +24,8 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="h-full scroll-smooth">
-      <body className={`${outfit.variable} ${jetbrainsMono.variable} min-h-screen bg-neutral-950 text-neutral-100 flex flex-col md:flex-row antialiased font-sans`}>
-        {/* Global Navigation sidebar */}
-        <Sidebar />
-        
-        {/* Main Content wrapper */}
-        <div className="flex-1 w-full min-h-screen bg-mesh-grid bg-neutral-950 md:pl-20 lg:pl-64 transition-all duration-300">
-          {children}
-        </div>
+      <body className={`${outfit.variable} ${jetbrainsMono.variable} min-h-screen bg-neutral-950 text-neutral-100 flex flex-col antialiased font-sans overflow-x-hidden`}>
+        {children}
       </body>
     </html>
   );
